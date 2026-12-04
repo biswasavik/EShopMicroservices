@@ -1,6 +1,12 @@
 services:
   catalogdb:
-    image: postgress
+    image: postgres:17
+
+  catalog.api:
+    image: ${DOCKER_REGISTRY-}catalogapi
+    build:
+      context: .
+      dockerfile: services/catalog/Catalog.Api/Dockerfile
 
 volumes:
   postgres_catalog:
