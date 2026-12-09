@@ -5,5 +5,7 @@
   <Project Path="docker-compose.dcproj">
     <Build />
   </Project>
+  <Project Path="Services/Basket/Basket.API/Basket.API.csproj" Id="5a2b69e8-61c3-4645-96ea-3840132d2d9c" />
   <Project Path="services/catalog/Catalog.Api/Catalog.Api.csproj" Id="b21d43a3-f548-436b-8d70-acec606a1250" />
+  <Project Path="Services/Discount/Discount.Grpc/Discount.Grpc.csproj" Id="5bba5114-6e8e-4be1-a450-cd3ace43497b" />
 </Solution>

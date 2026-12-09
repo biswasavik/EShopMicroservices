@@ -1,6 +1,14 @@
+version: '3.8'
+
 services:
   catalogdb:
     image: postgres:17
+
+  basketdb:
+    image: postgres:17
+
+  distributedcache:
+    image: redis
 
   catalog.api:
     image: ${DOCKER_REGISTRY-}catalogapi
@@ -8,5 +16,13 @@ services:
       context: .
       dockerfile: services/catalog/Catalog.Api/Dockerfile
 
+  basket.api:
+    image: ${DOCKER_REGISTRY-}basketapi
+    build:
+      context: .
+      dockerfile: Services/Basket/Basket.API/Dockerfile
+
 volumes:
   postgres_catalog:
+  postgres_basket:
+
